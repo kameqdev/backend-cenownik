@@ -1,3 +1,11 @@
+# Cenownik Backend
+implementation project for the Solvro science club.
+
+## Features
+- Create and update users
+- Add amazon product offers for price tracking
+- Email user when target price was reached
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
